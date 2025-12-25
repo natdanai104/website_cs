@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photographer Profile - ณัฐดนัย คุณธรณ์</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@200;400;600&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4e8ed 100%);
+            font-family: 'Kanit', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 950px; /* ขยายความกว้างรวม */
+            width: 100%;
+            background: white;
+            display: flex;
+            flex-wrap: wrap;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+            border-radius: 30px;
+            overflow: hidden;
+        }
+
+        .sidebar {
+            flex: 1.2; /* ขยายส่วน Sidebar ให้กว้างขึ้นเพื่อให้ชื่อพอดี */
+            min-width: 350px;
+            background: linear-gradient(180deg, #121212 0%, #2d3436 100%);
+            color: white;
+            padding: 50px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .profile-img-container {
+            position: relative;
+            margin-bottom: 30px;
+        }
+
+        .profile-img-container::before {
+            content: "";
+            position: absolute;
+            top: -8px; left: -8px; right: -8px; bottom: -8px;
+            border-radius: 50%;
+            border: 2px solid #ff6b6b;
+            box-shadow: 0 0 15px rgba(255, 107, 107, 0.3);
+        }
+
+        .profile-img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid white;
+        }
+
+        /* --- ปรับแต่งชื่อให้อยู่แถวเดียวกัน --- */
+        .name-wrapper {
+            width: 100%;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        h1 {
+            font-size: 1.7rem; /* ปรับขนาดให้พอดีกับแถวเดียว */
+            font-weight: 600;
+            white-space: nowrap; /* บังคับให้อยู่แถวเดียวกัน */
+            background: linear-gradient(to right, #ff6b6b, #ffbe76);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 0.5px;
+        }
+
+        .subtitle {
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 0.7rem;
+            color: #bdc3c7;
+            margin-bottom: 25px;
+        }
+
+        .student-id {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 6px 20px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            border: 1px solid rgba(255,107,107,0.4);
+            color: #ff6b6b;
+            font-weight: 600;
+        }
+
+        .content {
+            flex: 1.5;
+            min-width: 350px;
+            padding: 60px 40px;
+            background: #fff;
+        }
+
+        .section-title {
+            font-size: 0.8rem;
+            color: #ff6b6b;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+            display: flex;
+            align-items: center;
+        }
+
+        .section-title::after {
+            content: "";
+            height: 1px;
+            flex: 1;
+            background: linear-gradient(to right, #ff6b6b, transparent);
+            margin-left: 15px;
+        }
+
+        .info-card { display: grid; gap: 15px; }
+
+        .info-item {
+            background: #fafafa;
+            padding: 18px;
+            border-radius: 12px;
+            border-left: 5px solid #eee;
+            transition: 0.3s;
+        }
+
+        .info-item:hover {
+            border-left-color: #ff6b6b;
+            background: #fff8f8;
+            transform: translateX(5px);
+        }
+
+        .info-item label {
+            display: block;
+            font-size: 0.7rem;
+            color: #999;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        .info-item span {
+            font-size: 1.1rem;
+            color: #333;
+            font-weight: 400;
+        }
+
+        /* สำหรับมือถือ */
+        @media (max-width: 768px) {
+            h1 { font-size: 1.4rem; }
+            .sidebar { min-width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="sidebar">
+            <div class="profile-img-container">
+                <img src="https://scontent-bkk1-1.xx.fbcdn.net/v/t39.30808-6/454029595_1696619727831433_6126227749053174980_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=7a0n7dWqUCIQ7kNvwHhHCNN&_nc_oc=AdmyjfVLMWBIAlz4dQPI8YCz46jFtdyfhFRnSKPqmSf3rf9cym5MsBHlDJjLzi5WjSc&_nc_zt=23&_nc_ht=scontent-bkk1-1.xx&_nc_gid=Sx_PtK-IX_ZgkhhhuhbLOg&oh=00_AfkVT-owJHSnZbQOAR1avOnhVVo4r76-kq1Rc6HwaTZ9OA&oe=69528404" 
+                     alt="ณัฐดนัย คุณธรณ์" class="profile-img">
+            </div>
+            
+            <div class="name-wrapper">
+                <h1>นาย ณัฐดนัย คุณธรณ์</h1>
+            </div>
+
+            <div class="subtitle">Photographer & Developer</div>
+            <div class="student-id">ID: 683245104</div>
+        </div>
+
+        <div class="content">
+            <div class="section-title">Academic Details</div>
+            
+            <div class="info-card">
+                <div class="info-item">
+                    <label>Major / สาขาวิชา</label>
+                    <span>วิทยาการคอมพิวเตอร์</span>
+                </div>
+
+                <div class="info-item">
+                    <label>Faculty / คณะ</label>
+                    <span>วิทยาศาสตร์-เทคโนโลยี</span>
+                </div>
+
+                <div class="info-item">
+                    <label>University / มหาวิทยาลัย</label>
+                    <span>มหาวิทยาลัยราชภัฏหมู่บ้านจอมบึง</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
